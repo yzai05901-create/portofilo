@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mudasir Ahmad — AI student and aspiring developer exploring Python, artificial intelligence, NLP and web development." />
+  <meta name="theme-color" content="#090d0b" />
+  <title>Mudasir Ahmad — AI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090d0b;--panel:#101713;--panel2:#141e18;--line:#26352b;--text:#edf5ee;--muted:#9aa99d;--green:#b8f36b;--green2:#7fbf45;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:Manrope, sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(184,243,107,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(184,243,107,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:-1}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}
+    .brand{font-weight:800;letter-spacing:-1px;font-size:20px}.brand span{color:var(--green)}
+    .navlinks{display:flex;gap:30px;color:#b6c2b8;font-size:13px}.navlinks a:hover{color:var(--green)}
+    .nav-cta{font:500 11px 'DM Mono';letter-spacing:.08em;color:var(--green);border:1px solid #425b3a;padding:11px 16px;border-radius:3px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:90px 0 100px}
+    .eyebrow,.kicker{font:11px 'DM Mono';letter-spacing:.17em;text-transform:uppercase;color:var(--green)}
+    .eyebrow:before{content:"";display:inline-block;width:24px;height:1px;background:var(--green);vertical-align:middle;margin-right:12px}
+    h1{font-size:clamp(48px,7vw,88px);line-height:1.03;letter-spacing:-.075em;margin:26px 0 22px;font-weight:800}
+    h1 em{font-style:normal;color:var(--green)}
+    .intro{max-width:570px;color:#aab7ad;font-size:16px;line-height:1.9}
+    .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+    .btn{padding:14px 20px;border-radius:3px;font-size:12px;font-weight:800;letter-spacing:.03em;display:inline-flex;align-items:center;gap:12px;transition:.25s}
+    .btn.primary{background:var(--green);color:#10170d}.btn.primary:hover{background:#d0ff91;transform:translateY(-3px)}
+    .btn.secondary{border:1px solid #35443a;color:#e0e9e1}.btn.secondary:hover{border-color:var(--green);color:var(--green)}
+    .hero-note{margin-top:50px;display:flex;gap:26px;color:#849389;font:10px 'DM Mono';letter-spacing:.08em;text-transform:uppercase}
+    .hero-note span:before{content:"↗";color:var(--green);margin-right:8px}
+    .visual{position:relative;min-height:440px;display:grid;place-items:center}
+    .orbit{width:min(390px,90%);aspect-ratio:1;border:1px solid #314333;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(128,184,83,.12),transparent 63%)}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(184,243,107,.18);border-radius:50%;inset:34px}
+    .orbit:after{inset:72px;border-style:dashed;animation:spin 36s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .monogram{font-size:112px;font-weight:800;letter-spacing:-.1em;color:var(--green);text-shadow:0 0 60px #8ac94b44;z-index:1}
+    .orbit-label{position:absolute;background:#111a14;border:1px solid #344735;padding:9px 13px;font:10px 'DM Mono';color:#c6d6c8;letter-spacing:.08em}
+    .label1{top:15%;right:-5%}.label2{bottom:17%;left:-7%}.label3{bottom:4%;right:13%}
+    .status{position:absolute;top:8%;left:0;display:flex;align-items:center;gap:9px;color:#a8b7ab;font:10px 'DM Mono';letter-spacing:.08em}
+    .dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+    section{padding:105px 0;border-top:1px solid rgba(255,255,255,.07)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:44px;gap:25px}
+    .section-head h2{font-size:clamp(34px,5vw,52px);letter-spacing:-.06em;line-height:1.1;margin-top:13px}
+    .section-head p{color:var(--muted);max-width:340px;font-size:13px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+    .about-copy{font-size:17px;color:#b3c0b6;line-height:1.95}.about-copy strong{color:#eff7ef}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{border:1px solid var(--line);background:linear-gradient(145deg,#121a15,#0d120f);padding:22px;min-height:118px}
+    .fact small{font:10px 'DM Mono';color:var(--green);letter-spacing:.1em;text-transform:uppercase}
+    .fact h3{font-size:16px;margin-top:12px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .skill{padding:23px;border:1px solid var(--line);background:#0e1511;min-height:130px;transition:.25s}
+    .skill:hover{border-color:#6d914d;transform:translateY(-4px);background:#131d16}
+    .skill .num{font:10px 'DM Mono';color:var(--green)}.skill h3{font-size:17px;margin:22px 0 5px}.skill p{font-size:11px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .project{border:1px solid var(--line);background:linear-gradient(160deg,#141d17,#0c120e);padding:25px;min-height:270px;display:flex;flex-direction:column;transition:.25s}
+    .project:hover{transform:translateY(-5px);border-color:#71954f}
+    .project-top{display:flex;justify-content:space-between;color:var(--green);font:10px 'DM Mono'}
+    .project h3{font-size:22px;letter-spacing:-.04em;margin:36px 0 10px}
+    .project p{font-size:13px;color:var(--muted);line-height:1.8}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:24px}
+    .tag{font:9px 'DM Mono';color:#c1d1c3;border:1px solid #344337;padding:6px 8px}
+    .education{display:grid;grid-template-columns:160px 1fr;gap:30px;padding:25px 0;border-top:1px solid var(--line)}
+    .education .date{font:11px 'DM Mono';color:var(--green)}
+    .education h3{font-size:20px}.education p{font-size:13px;color:var(--muted);margin-top:7px}
+    .contact-box{border:1px solid #3b5038;background:radial-gradient(circle at 90% 10%,#243a22 0,transparent 36%),#101713;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact-box h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.06em;line-height:1.1;margin:12px 0}
+    .contact-box p{color:var(--muted);font-size:13px}
+    footer{padding:28px 0;color:#819086;font:10px 'DM Mono';display:flex;justify-content:space-between;gap:20px}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:20px;padding:75px 0}.visual{min-height:350px}.orbit{width:300px}.monogram{font-size:88px}.about-grid{grid-template-columns:1fr;gap:35px}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.project{min-height:230px}.section-head{align-items:start;flex-direction:column}.contact-box{padding:32px;align-items:start;flex-direction:column}.education{grid-template-columns:1fr;gap:8px}}
+    @media(max-width:430px){.wrap{width:min(100% - 30px,1120px)}.hero{min-height:auto}.hero-note{gap:12px;flex-wrap:wrap}.skills{gap:8px}.skill{padding:16px;min-height:120px}.facts{gap:8px}.fact{padding:16px}.orbit-label{font-size:8px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">MUDASIR<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+    </nav>
+    <a class="nav-cta" href="#contact">LET'S TALK ↗</a>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">AI STUDENT · ASPIRING DEVELOPER</div>
+        <h1>Building ideas<br>into <em>intelligence.</em></h1>
+        <p class="intro">I'm Mudasir Ahmad — an AI student exploring the space where Python, intelligent systems and thoughtful design meet. I enjoy learning by building practical things that solve real problems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">EXPLORE MY WORK <span>↗</span></a>
+          <a class="btn secondary" href="#contact">GET IN TOUCH</a>
+        </div>
+        <div class="hero-note"><span>Curious by nature</span><span>Learning every day</span></div>
+      </div>
+      <div class="visual" aria-label="Mudasir monogram graphic">
+        <div class="status"><i class="dot"></i> OPEN TO LEARNING & COLLABORATION</div>
+        <div class="orbit">
+          <div class="monogram">M.</div>
+          <div class="orbit-label label1">ARTIFICIAL INTELLIGENCE</div>
+          <div class="orbit-label label2">PYTHON / NLP</div>
+          <div class="orbit-label label3">BUILD · LEARN · REPEAT</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">01 / ABOUT</div><h2>A little about me.</h2></div><p>Curiosity is where every good project begins.</p></div>
+        <div class="about-grid reveal">
+          <p class="about-copy">I'm currently studying <strong>Artificial Intelligence</strong> and building my foundation in programming, machine learning and natural language processing. I like breaking complex ideas into simple steps, experimenting with code and turning what I learn into working projects. My goal is to grow into a developer who builds useful, human-centred technology.</p>
+          <div class="facts">
+            <div class="fact"><small>01 / Focus</small><h3>Artificial Intelligence</h3></div>
+            <div class="fact"><small>02 / Interest</small><h3>NLP & Machine Learning</h3></div>
+            <div class="fact"><small>03 / Approach</small><h3>Learn by Building</h3></div>
+            <div class="fact"><small>04 / Based in</small><h3>Pakistan</h3></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">02 / TOOLKIT</div><h2>Skills I'm growing.</h2></div><p>A practical foundation, with plenty more to explore.</p></div>
+        <div class="skills reveal">
+          <article class="skill"><div class="num">01 — CODE</div><h3>Python</h3><p>Programming fundamentals & scripting</p></article>
+          <article class="skill"><div class="num">02 — WEB</div><h3>HTML & CSS</h3><p>Responsive page structure and styling</p></article>
+          <article class="skill"><div class="num">03 — WEB</div><h3>JavaScript</h3><p>Interactive web experiences</p></article>
+          <article class="skill"><div class="num">04 — AI</div><h3>AI Fundamentals</h3><p>Neural networks and intelligent systems</p></article>
+          <article class="skill"><div class="num">05 — LANGUAGE</div><h3>NLP</h3><p>Text processing and language concepts</p></article>
+          <article class="skill"><div class="num">06 — DATA</div><h3>Machine Learning</h3><p>Learning core models and methods</p></article>
+          <article class="skill"><div class="num">07 — TOOLS</div><h3>Git & VS Code</h3><p>Development workflow and editing</p></article>
+          <article class="skill"><div class="num">08 — MINDSET</div><h3>Problem Solving</h3><p>Breaking problems into clear steps</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">03 / SELECTED WORK</div><h2>Things I'm building.</h2></div><p>A few learning projects from my development journey. Details and live links can be added as each project is ready.</p></div>
+        <div class="projects reveal">
+          <article class="project"><div class="project-top"><span>PROJECT / 01</span><span>AI · AUTOMATION</span></div><h3>AI Email Agent</h3><p>An exploration of using AI to help understand and work with email workflows, with Python and connected services.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">GMAIL API</span><span class="tag">AI</span></div></article>
+          <article class="project"><div class="project-top"><span>PROJECT / 02</span><span>COMPUTER VISION</span></div><h3>AI Jarvis</h3><p>A hands-on assistant project exploring hand tracking, gesture recognition and virtual mouse interaction.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">OPENCV</span><span class="tag">VISION</span></div></article>
+          <article class="project"><div class="project-top"><span>PROJECT / 03</span><span>WEB · AI</span></div><h3>NOVA AI</h3><p>A web application concept focused on bringing an AI-powered experience together with a clean interface.</p><div class="tags"><span class="tag">FLASK</span><span class="tag">SQLITE</span><span class="tag">WEB</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">04 / EDUCATION</div><h2>Learning in progress.</h2></div><p>Building strong fundamentals one concept at a time.</p></div>
+        <div class="education reveal"><div class="date">CURRENT</div><div><h3>Artificial Intelligence — Undergraduate Studies</h3><p>Studying core computing and AI subjects while developing practical programming projects. Add your university name and expected graduation year here.</p></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <div><div class="kicker">05 / CONTACT</div><h2>Have an idea?<br>Let's build it.</h2><p>Open to learning, meaningful collaborations and interesting projects.</p></div>
+          <a class="btn primary" href="mailto:your.email@example.com">EMAIL ME <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© <span id="year"></span> MUDASIR AHMAD</span><span>DESIGNED WITH CURIOSITY · BUILT TO GROW</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
